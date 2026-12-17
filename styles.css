@@ -120,16 +120,18 @@ a {
 
 .hero-inner {
   position: relative;
-  display: grid;
-  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
-  align-items: center;
-  gap: 2rem;
+  max-width: 900px;
 }
 
-.hero-visual {
-  min-height: 520px;
-  background: url("band-photo.jpg") center / contain no-repeat;
+.hero-thumb {
+  position: absolute;
+  top: 1rem;
+  right: 1.5rem;
+  width: 76px;
+  height: 76px;
+  object-fit: cover;
   border: 1px solid var(--border);
+  filter: grayscale(1);
 }
 
 .eyebrow,
@@ -146,7 +148,7 @@ a {
 h1 {
   margin: 0 0 2rem;
   font-family: var(--display);
-  font-size: clamp(4.5rem, 10vw, 8.5rem);
+  font-size: clamp(5rem, 14vw, 11rem);
   font-weight: 400;
   line-height: 0.85;
   letter-spacing: 0.05em;
@@ -323,16 +325,6 @@ h2 {
 :focus-visible {
   outline: 2px solid var(--bg-alt);
   outline-offset: 3px;
-}
-
-@media (max-width: 820px) {
-  .hero-inner {
-    grid-template-columns: 1fr;
-  }
-
-  .hero-visual {
-    min-height: 380px;
-  }
 }
 
 @media (max-width: 640px) {
