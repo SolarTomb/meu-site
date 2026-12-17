@@ -193,6 +193,22 @@ h1 span {
   color: #000;
 }
 
+.photo-band {
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1.5rem;
+  background: #000;
+  border-bottom: 1px solid var(--border);
+}
+
+.photo-band img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 70vh;
+  object-fit: contain;
+}
+
 .section {
   padding: 6rem 0;
   border-bottom: 1px solid var(--border);
