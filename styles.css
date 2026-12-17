@@ -120,7 +120,16 @@ a {
 
 .hero-inner {
   position: relative;
-  max-width: 900px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  gap: 2rem;
+}
+
+.hero-visual {
+  min-height: 520px;
+  background: url("band-photo.jpg") center / contain no-repeat;
+  border: 1px solid var(--border);
 }
 
 .eyebrow,
@@ -137,7 +146,7 @@ a {
 h1 {
   margin: 0 0 2rem;
   font-family: var(--display);
-  font-size: clamp(5rem, 14vw, 11rem);
+  font-size: clamp(4.5rem, 10vw, 8.5rem);
   font-weight: 400;
   line-height: 0.85;
   letter-spacing: 0.05em;
@@ -191,22 +200,6 @@ h1 span {
 .button-secondary:hover {
   background: #fff;
   color: #000;
-}
-
-.photo-band {
-  display: flex;
-  justify-content: center;
-  padding: 2rem 1.5rem;
-  background: #000;
-  border-bottom: 1px solid var(--border);
-}
-
-.photo-band img {
-  display: block;
-  width: auto;
-  max-width: 100%;
-  max-height: 70vh;
-  object-fit: contain;
 }
 
 .section {
@@ -330,6 +323,16 @@ h2 {
 :focus-visible {
   outline: 2px solid var(--bg-alt);
   outline-offset: 3px;
+}
+
+@media (max-width: 820px) {
+  .hero-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-visual {
+    min-height: 380px;
+  }
 }
 
 @media (max-width: 640px) {
