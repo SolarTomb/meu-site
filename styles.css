@@ -226,6 +226,17 @@ h2 {
   margin: 0 0 2rem;
 }
 
+.ig-embed {
+  display: flex;
+  justify-content: center;
+  margin-top: 2.5rem;
+}
+
+.ig-embed iframe,
+.ig-embed .instagram-media {
+  max-width: 100% !important;
+}
+
 .section-text {
   color: var(--muted);
   font-size: 1.05rem;
