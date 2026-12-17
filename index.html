@@ -5,17 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Meu site pessoal — um projeto simples publicado com Cloudflare Pages."
+      content="Solar Tomb — doom metal. Sobre a banda, integrantes e contato."
     />
-    <meta name="theme-color" content="#0f172a" />
-    <title>Meu Site | Seu Nome</title>
+    <meta name="theme-color" content="#080808" />
+    <title>SOLAR TOMB — Doom Metal</title>
     <link rel="icon" href="favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <header class="site-header">
       <div class="container header-inner">
-        <a class="brand" href="#inicio">seu.nome<span>.</span></a>
+        <a class="brand" href="#inicio">SOLAR<span>TOMB</span></a>
 
         <button
           class="menu-toggle"
@@ -30,7 +30,7 @@
 
         <nav class="menu" id="menu" aria-label="Navegação principal">
           <a href="#sobre">Sobre</a>
-          <a href="#projetos">Projetos</a>
+          <a href="#integrantes">Integrantes</a>
           <a href="#contato">Contato</a>
         </nav>
       </div>
@@ -39,73 +39,87 @@
     <main>
       <section class="hero" id="inicio">
         <div class="container hero-inner">
-          <p class="eyebrow">Olá, eu sou o Seu Nome 👋</p>
-          <h1>Eu construo coisas<br />para a <span>web</span>.</h1>
+          <p class="eyebrow">Doom metal · desde 2026</p>
+          <h1>SOLAR<br /><span>TOMB</span></h1>
           <p class="hero-text">
-            Este é um site estático simples, feito com HTML, CSS e JavaScript.
-            Edite este arquivo para contar a sua história.
+            Riffs lentos, peso e escuridão. Uma banda criada para quem caminha
+            com a luz morta do sol.
           </p>
           <div class="actions">
-            <a class="button button-primary" href="#projetos">Ver projetos</a>
-            <a class="button button-secondary" href="#contato">Falar comigo</a>
+            <a class="button button-primary" href="#sobre">Conheça a banda</a>
+            <a class="button button-secondary" href="#contato">Contato</a>
           </div>
         </div>
       </section>
 
       <section class="section" id="sobre">
-        <div class="container">
-          <h2>Sobre mim</h2>
+        <div class="container narrow">
+          <p class="section-label">01 / A banda</p>
+          <h2>Sobre</h2>
           <p class="section-text">
-            Escreva aqui um parágrafo curto sobre você: o que faz, o que gosta
-            de aprender e quais problemas gosta de resolver. Mantenha simples —
-            uma ou duas frases já bastam.
+            Escreva aqui a história da Solar Tomb: quando nasceu, de onde vem,
+            o que a move. Mantenha o texto curto e direto — poucas linhas com
+            peso valem mais que um parágrafo longo.
+          </p>
+          <p class="section-text">
+            Sugestão: fale do som, das influências e da atmosfera que vocês
+            querem criar nos shows.
           </p>
         </div>
       </section>
 
-      <section class="section section-alt" id="projetos">
+      <section class="section section-alt" id="integrantes">
         <div class="container">
-          <h2>Projetos</h2>
+          <p class="section-label">02 / Formação</p>
+          <h2>Integrantes</h2>
           <div class="grid">
             <article class="card">
-              <span class="card-tag">Web</span>
-              <h3>Projeto um</h3>
-              <p>Uma descrição curta do que esse projeto faz.</p>
-              <a href="#" aria-label="Saiba mais sobre o projeto um">Saiba mais →</a>
+              <span class="card-number">01</span>
+              <h3>Nome do vocalista</h3>
+              <p>Vocais</p>
             </article>
             <article class="card">
-              <span class="card-tag">Código aberto</span>
-              <h3>Projeto dois</h3>
-              <p>Uma descrição curta do que esse projeto faz.</p>
-              <a href="#" aria-label="Saiba mais sobre o projeto dois">Saiba mais →</a>
+              <span class="card-number">02</span>
+              <h3>Nome do guitarrista</h3>
+              <p>Guitarra</p>
             </article>
             <article class="card">
-              <span class="card-tag">Estudo</span>
-              <h3>Projeto três</h3>
-              <p>Uma descrição curta do que esse projeto faz.</p>
-              <a href="#" aria-label="Saiba mais sobre o projeto três">Saiba mais →</a>
+              <span class="card-number">03</span>
+              <h3>Nome do baixista</h3>
+              <p>Baixo</p>
+            </article>
+            <article class="card">
+              <span class="card-number">04</span>
+              <h3>Nome do baterista</h3>
+              <p>Bateria</p>
             </article>
           </div>
         </div>
       </section>
 
       <section class="section" id="contato">
-        <div class="container contato-inner">
-          <h2>Vamos conversar?</h2>
+        <div class="container narrow">
+          <p class="section-label">03 / Contato</p>
+          <h2>Fale com a banda</h2>
           <p class="section-text">
-            Substitua o e-mail abaixo pelo seu. O link abre o aplicativo de
-            e-mail do visitante.
+            Para shows, entrevistas ou parcerias, escreva para nós.
           </p>
-          <a class="button button-primary" href="mailto:seuemail@example.com">
-            Enviar e-mail
+          <a class="button button-primary" href="mailto:contato@example.com">
+            contato@example.com
           </a>
+
+          <ul class="socials" aria-label="Redes sociais">
+            <li><a href="#" target="_blank" rel="noopener noreferrer">Instagram ↗</a></li>
+            <li><a href="#" target="_blank" rel="noopener noreferrer">YouTube ↗</a></li>
+            <li><a href="#" target="_blank" rel="noopener noreferrer">Bandcamp ↗</a></li>
+          </ul>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <p>© <span id="year">2026</span> Seu Nome. Feito com HTML, CSS e JS.</p>
+        <p>© <span id="year">2026</span> Solar Tomb. Todos os direitos reservados.</p>
         <a href="#inicio">Voltar ao topo ↑</a>
       </div>
     </footer>
