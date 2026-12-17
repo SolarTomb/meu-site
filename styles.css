@@ -151,16 +151,6 @@ h1 span {
   text-shadow: 6px 6px 0 #000;
 }
 
-.band-logo {
-  display: block;
-  width: 160px;
-  height: 160px;
-  object-fit: cover;
-  border: 1px solid var(--accent);
-  filter: grayscale(1) contrast(1.2) brightness(0.9);
-  margin-bottom: 2rem;
-}
-
 .hero-text {
   color: #c6c1b8;
   font-size: 1.15rem;
