@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Meu site pessoal — um projeto simples publicado com Cloudflare Pages."
+    />
+    <meta name="theme-color" content="#0f172a" />
+    <title>Meu Site | Seu Nome</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#inicio">seu.nome<span>.</span></a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+          aria-controls="menu"
+        >
+          <span></span><span></span><span></span>
+        </button>
+
+        <nav class="menu" id="menu" aria-label="Navegação principal">
+          <a href="#sobre">Sobre</a>
+          <a href="#projetos">Projetos</a>
+          <a href="#contato">Contato</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="inicio">
+        <div class="container hero-inner">
+          <p class="eyebrow">Olá, eu sou o Seu Nome 👋</p>
+          <h1>Eu construo coisas<br />para a <span>web</span>.</h1>
+          <p class="hero-text">
+            Este é um site estático simples, feito com HTML, CSS e JavaScript.
+            Edite este arquivo para contar a sua história.
+          </p>
+          <div class="actions">
+            <a class="button button-primary" href="#projetos">Ver projetos</a>
+            <a class="button button-secondary" href="#contato">Falar comigo</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="sobre">
+        <div class="container">
+          <h2>Sobre mim</h2>
+          <p class="section-text">
+            Escreva aqui um parágrafo curto sobre você: o que faz, o que gosta
+            de aprender e quais problemas gosta de resolver. Mantenha simples —
+            uma ou duas frases já bastam.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="projetos">
+        <div class="container">
+          <h2>Projetos</h2>
+          <div class="grid">
+            <article class="card">
+              <span class="card-tag">Web</span>
+              <h3>Projeto um</h3>
+              <p>Uma descrição curta do que esse projeto faz.</p>
+              <a href="#" aria-label="Saiba mais sobre o projeto um">Saiba mais →</a>
+            </article>
+            <article class="card">
+              <span class="card-tag">Código aberto</span>
+              <h3>Projeto dois</h3>
+              <p>Uma descrição curta do que esse projeto faz.</p>
+              <a href="#" aria-label="Saiba mais sobre o projeto dois">Saiba mais →</a>
+            </article>
+            <article class="card">
+              <span class="card-tag">Estudo</span>
+              <h3>Projeto três</h3>
+              <p>Uma descrição curta do que esse projeto faz.</p>
+              <a href="#" aria-label="Saiba mais sobre o projeto três">Saiba mais →</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contato">
+        <div class="container contato-inner">
+          <h2>Vamos conversar?</h2>
+          <p class="section-text">
+            Substitua o e-mail abaixo pelo seu. O link abre o aplicativo de
+            e-mail do visitante.
+          </p>
+          <a class="button button-primary" href="mailto:seuemail@example.com">
+            Enviar e-mail
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© <span id="year">2026</span> Seu Nome. Feito com HTML, CSS e JS.</p>
+        <a href="#inicio">Voltar ao topo ↑</a>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
