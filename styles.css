@@ -123,17 +123,6 @@ a {
   max-width: 900px;
 }
 
-.hero-thumb {
-  position: absolute;
-  top: 1rem;
-  right: 1.5rem;
-  width: 76px;
-  height: 76px;
-  object-fit: cover;
-  border: 1px solid var(--border);
-  filter: grayscale(1);
-}
-
 .eyebrow,
 .section-label {
   margin: 0 0 1.5rem;
