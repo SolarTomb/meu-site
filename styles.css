@@ -234,40 +234,45 @@ h2 {
 
 .grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 1px;
-  background: var(--border);
-  border: 1px solid var(--border);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
 }
 
 .card {
   background: var(--surface);
-  padding: 2rem 1.75rem;
-  transition: background 0.2s;
+  border: 1px solid var(--border);
+  border-left: 4px solid var(--accent);
+  padding: 2rem 2rem 1.75rem;
+  transition: background 0.2s, transform 0.2s;
 }
 
 .card:hover {
   background: #1c1c1c;
-}
-
-.card-number {
-  color: var(--accent);
-  font-family: Impact, "Arial Black", sans-serif;
-  font-size: 2rem;
-  letter-spacing: 0.08em;
+  transform: translateY(-3px);
 }
 
 .card h3 {
-  margin: 0.75rem 0 0.25rem;
-  font-size: 1.05rem;
+  margin: 0 0 0.35rem;
+  font-family: Impact, "Arial Black", "Helvetica Neue", sans-serif;
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+  line-height: 1;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
 }
 
 .card p {
   margin: 0;
-  color: var(--muted);
-  font-size: 0.9rem;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .socials {
